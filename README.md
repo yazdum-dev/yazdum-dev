@@ -90,8 +90,16 @@ I work across the whole delivery path: product interfaces, backend services, dat
 ## GitHub activity
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yazdum-dev&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&title_color=0E52FF&text_color=657187&icon_color=0E52FF&border_color=D9E4F2&bg_color=FFFFFF" alt="Yazdum GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yazdum-dev&layout=compact&langs_count=8&hide_border=false&title_color=0E52FF&text_color=657187&border_color=D9E4F2&bg_color=FFFFFF" alt="Most used languages" />
+  <img
+    height="180"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yazdum-dev&theme=github_dark"
+    alt="Yazdum GitHub statistics"
+  />
+  <img
+    height="180"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yazdum-dev&theme=github_dark"
+    alt="Most used languages"
+  />
 </p>
 
 ## Currently focused on
