@@ -87,20 +87,6 @@ I work across the whole delivery path: product interfaces, backend services, dat
   <img src="https://img.shields.io/badge/CI%2FCD-0E52FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
 </p>
 
-## GitHub activity
-
-<p align="center">
-  <img
-    height="180"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yazdum-dev&theme=github_dark"
-    alt="Yazdum GitHub statistics"
-  />
-  <img
-    height="180"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yazdum-dev&theme=github_dark"
-    alt="Most used languages"
-  />
-</p>
 
 ## Currently focused on
 
